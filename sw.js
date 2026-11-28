@@ -1,6 +1,6 @@
 // Service worker de Aire: permite instalar la app y abrirla sin conexión.
 // Subí el número de versión cada vez que cambies archivos de la app.
-const CACHE = 'aire-v3';
+const CACHE = 'aire-v4';
 const SHELL = [
   './', './index.html', './config.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png'
