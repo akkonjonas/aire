@@ -6,6 +6,6 @@
 //    clave "service_role".
 // Si dejás esto vacío, la app funciona igual pero guarda solo en el dispositivo.
 window.AIRE_CONFIG = {
-  SUPABASE_URL: "https://prnrrnythbhbqdwdbaim.supabase.co/rest/v1/",
+  SUPABASE_URL: "https://prnrrnythbhbqdwdbaim.supabase.co/",
   SUPABASE_ANON_KEY: "sb_publishable_Q9InQTf_8X8h-cVC_Z3Ykw_Z6mTWy4m"
 };
