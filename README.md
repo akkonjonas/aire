@@ -17,7 +17,7 @@ App web instalable (PWA) que te acompaña a dejar de fumar:
 ## 1. Base de datos en la nube (Supabase, gratis)
 
 1. Creá una cuenta en <https://supabase.com> y un proyecto nuevo (región: São Paulo es la más cercana a Argentina).
-2. Entrá a **SQL Editor → New query**, pegá el contenido de `supabase/schema.sql` y tocá **Run**. Eso crea la tabla `progreso` con reglas para que cada persona solo vea sus propios datos.
+2. Entrá a **SQL Editor → New query**, pegá el contenido de `supabase/schema.sql` y tocá **Run**. Eso crea la tabla `aire_progreso` con reglas para que cada persona solo vea sus propios datos.
 3. Entrá a **Project Settings → API** y copiá:
    - **Project URL**
    - La clave **anon public**
